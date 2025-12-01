@@ -1,0 +1,5 @@
+{
+  "name": "CineMind AI",
+  "description": "A next-generation media explorer powered by Gemini 2.5 Flash. Features natural language search, deep content analysis, and interactive data visualization for movie and TV enthusiasts.",
+  "requestFramePermissions": []
+}
